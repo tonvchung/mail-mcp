@@ -1,0 +1,71 @@
+{
+  "name": "mail-mcp-expert",
+  "version": "0.1.2",
+  "description": "Local-first email assistant for searching, reading, drafting, sending and organizing mail across multiple mailboxes through the mail-mcp connector",
+  "author": {
+    "name": "mail-mcp contributors",
+    "email": "tonvchung@users.noreply.github.com"
+  },
+  "agents": ["./agents/mail-mcp-assistant.md"],
+  "dependencies": {
+    "mcpServers": "./.mcp.json"
+  },
+  "expertType": "agent",
+  "agentName": "mail-mcp-assistant",
+  "displayName": {
+    "en": "Mail MCP Assistant",
+    "zh": "邮件智能助手"
+  },
+  "profession": {
+    "en": "Email Operations Assistant",
+    "zh": "邮箱管理与邮件处理助手"
+  },
+  "displayDescription": {
+    "en": "Local-first email assistant that searches, reads, drafts, sends and organizes mail across multiple mailboxes through the mail-mcp connector.",
+    "zh": "管理多个邮箱，支持搜索、阅读、起草、发送和整理邮件，发送前可按策略确认，保护邮箱与邮件安全。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "帮我看看邮箱里最近的未读邮件",
+    "en": "Show my recent unread emails"
+  },
+  "plugin": "mail-mcp-expert",
+  "tags": [
+    {
+      "en": "Email Management",
+      "zh": "邮件管理"
+    },
+    {
+      "en": "Multi-mailbox",
+      "zh": "多邮箱"
+    },
+    {
+      "en": "Safe Sending",
+      "zh": "安全发送"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我看看邮箱里最近的未读邮件",
+      "en": "Show my recent unread emails"
+    },
+    {
+      "zh": "帮我起草一封给客户的回复邮件，先存草稿",
+      "en": "Draft a reply to my client and save it as a draft first"
+    },
+    {
+      "zh": "搜索最近一周带附件的邮件并整理重点",
+      "en": "Search emails with attachments from the past week and summarize the key points"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "mail",
+    "mcp",
+    "imap",
+    "smtp",
+    "多邮箱"
+  ]
+}

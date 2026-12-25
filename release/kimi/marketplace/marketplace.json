@@ -1,0 +1,10 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "mail-mcp",
+      "displayName": "Mail MCP 邮件连接器",
+      "source": "./mail-mcp"
+    }
+  ]
+}

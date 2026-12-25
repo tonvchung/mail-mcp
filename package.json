@@ -1,0 +1,73 @@
+{
+  "name": "@tonv/mail-mcp",
+  "version": "0.1.2",
+  "description": "Local-first MCP connector for Gmail, Outlook/Microsoft 365, and IMAP/SMTP mailboxes with a local configuration UI",
+  "type": "module",
+  "bin": {
+    "mail-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "web",
+    "README.md",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "mcp": "node dist/index.js mcp",
+    "test": "vitest run",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test",
+    "release": "node scripts/package-release.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mail",
+    "email",
+    "gmail",
+    "outlook",
+    "imap",
+    "smtp",
+    "qq-mail",
+    "163-mail",
+    "coremail"
+  ],
+  "author": "mail-mcp contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonvchung/mail-mcp.git"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@napi-rs/keyring": "^2.1.3",
+    "better-sqlite3": "^13.2.0",
+    "imapflow": "^2.15.1",
+    "libmime": "^5.6.5",
+    "mailparser": "^3.15.9",
+    "nodemailer": "^11.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.14.0",
+    "@types/nodemailer": "^7.0.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

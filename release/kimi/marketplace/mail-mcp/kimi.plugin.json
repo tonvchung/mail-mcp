@@ -1,0 +1,36 @@
+{
+  "name": "mail-mcp",
+  "version": "0.1.2",
+  "description": "Local-first email MCP connector for Gmail, Outlook/Microsoft 365, QQ, 163, enterprise IMAP/SMTP mailboxes and Coremail.",
+  "keywords": [
+    "mcp",
+    "mail",
+    "email",
+    "gmail",
+    "outlook",
+    "qq-mail",
+    "163-mail",
+    "imap",
+    "smtp",
+    "coremail"
+  ],
+  "author": "mail-mcp contributors",
+  "license": "MIT",
+  "skills": "./skills/",
+  "sessionStart": {
+    "skill": "mail-mcp"
+  },
+  "interface": {
+    "displayName": "Mail MCP 邮件连接器",
+    "shortDescription": "本地优先的多邮箱 MCP 连接器，支持安全收发与整理邮件",
+    "longDescription": "通过本地 stdio MCP 服务连接 Gmail、Outlook/Microsoft 365、QQ、163、腾讯/阿里/网易企业邮与 Coremail。提供本地图形化配置台与 host/confirm 发送策略；凭据仅保存在系统钥匙串。",
+    "developerName": "mail-mcp contributors"
+  },
+  "mcpServers": {
+    "mail-mcp": {
+      "command": "node",
+      "args": ["./dist/index.js", "mcp"],
+      "cwd": "./"
+    }
+  }
+}

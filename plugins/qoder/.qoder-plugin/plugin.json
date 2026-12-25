@@ -1,0 +1,22 @@
+{
+  "name": "mail-mcp",
+  "version": "0.1.2",
+  "description": "Local-first email MCP connector for Gmail, Outlook/Microsoft 365, QQ, 163, enterprise IMAP/SMTP mailboxes and Coremail, with a local web configuration UI.",
+  "descriptionZh": "本地优先的邮箱 MCP 连接器，支持 Gmail、Outlook/Microsoft 365、QQ、163、腾讯/阿里/网易企业邮与 Coremail，并提供本地图形化配置台。",
+  "displayName": "Mail MCP 邮件连接器",
+  "author": {
+    "name": "mail-mcp contributors"
+  },
+  "keywords": [
+    "mcp",
+    "mail",
+    "email",
+    "gmail",
+    "outlook",
+    "qq-mail",
+    "163-mail",
+    "imap",
+    "smtp",
+    "coremail"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "mail-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@tonv/mail-mcp@0.1.2", "mcp"],
+      "timeout": 30000,
+      "runtime": {
+        "type": "node",
+        "version": ">=22.0.0"
+      },
+      "npmRegistries": [
+        "https://registry.npmmirror.com",
+        "https://registry.npmjs.org"
+      ],
+      "x-workbuddy": {
+        "displayName": {
+          "zh": "Mail MCP 邮件连接器",
+          "en": "Mail MCP"
+        },
+        "description": {
+          "zh": "连接后可搜索、阅读、起草、发送和整理多个邮箱的邮件。",
+          "en": "Connect to search, read, draft, send, and organize mail across multiple mailboxes."
+        },
+        "icon": "./avatars/expert.png",
+        "auth": {
+          "type": "none"
+        }
+      }
+    }
+  }
+}

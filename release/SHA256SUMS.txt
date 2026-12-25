@@ -1,0 +1,9 @@
+fdc11f6dcc5f03ba374bc8e49ee01335910cf36021e11ed902076ab9db9c9663  tonv-mail-mcp-0.1.2.tgz
+d87abe1666d53e4b3e3fdd942d6e4d5fc2a907e082542466fde49e93fd205b50  qoder/mail-mcp-0.1.2.zip
+4fad68079ebaee7dcff13e646ae21b570f56a114922f85bcd2ba0ebe1dbdd9dd  qoder/icon.png
+cea565e1f61fbe0ac61538ca3f171bebd6c750d394518b8234de53a6748f1863  qoder/icon.svg
+2c244b0adf24dc3d9c60cc2da2dcdff78ea6dd8d7872d09d20eea4f10f1fab3f  kimi/mail-mcp-0.1.2.zip
+d6a627ad233cf582ca3516d4c19391be980a9cbd2eb1500ff6668bba4f059323  kimi/marketplace/marketplace.json
+c8657a1b44e1ddbf4c8b57218e81b219ee39200af20500435177faa5fcd5fa18  workbuddy/mail-mcp-expert-0.1.2.zip
+a8677af6cf9385d2effcc556ab1fe512839e31669bbc3e9f6cb9babb018a5680  workbuddy/mcp.json
+f525e64014a8f938fcec40ea6ae7fc2c39527bb2f1a2dbb8b621093bc1ce49dd  workbuddy/mail-mcp-connector-0.1.2.zip

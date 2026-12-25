@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+build/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+mail-mcp-data/
+.workbuddy/

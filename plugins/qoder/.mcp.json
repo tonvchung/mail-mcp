@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mail-mcp": {
+      "command": "${QODER_NODE_RUNTIME}",
+      "args": ["${QODER_PLUGIN_ROOT}/dist/index.js", "mcp"]
+    }
+  }
+}

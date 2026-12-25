@@ -1,0 +1,22 @@
+{
+  "name": "Mail MCP 邮箱连接器",
+  "name_zh": "Mail MCP 邮箱连接器",
+  "name_en": "Mail MCP",
+  "description": "本地优先的邮箱连接器：搜索、阅读、起草、发送和整理 Gmail、Outlook、QQ、163 与企业邮箱邮件。",
+  "description_zh": "本地优先的邮箱连接器：搜索、阅读、起草、发送和整理 Gmail、Outlook、QQ、163 与企业邮箱邮件。",
+  "description_en": "Search, read, draft, send, and organize Gmail, Outlook, QQ, 163, and enterprise mail locally.",
+  "source": "mail-mcp",
+  "type": "mcp",
+  "version": "0.1.2",
+  "minWorkbuddyVersion": "5.0.0",
+  "examples_zh": [
+    "帮我看看邮箱里最近的未读邮件",
+    "搜索最近一周带附件的邮件并整理重点",
+    "帮我起草一封给客户的回复邮件，先存草稿"
+  ],
+  "examples_en": [
+    "Show my recent unread emails",
+    "Search emails with attachments from the past week and summarize the key points",
+    "Draft a reply to my client and save it as a draft first"
+  ]
+}
